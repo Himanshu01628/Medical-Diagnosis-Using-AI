@@ -1,6 +1,6 @@
 # Medical Diagnosis Using AI
 
-This repository is currently an empty project workspace for a team project exploring the use of artificial intelligence in medical diagnosis. No application, model, dataset, or clinical workflow is included yet.
+This repository is currently an empty project workspace for a team project exploring the use of artificial intelligence in medical diagnosis. No source code, trained model, dataset, or clinical workflow is included yet.
 
 ## Project status
 
